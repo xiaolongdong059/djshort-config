@@ -1,10 +1,10 @@
 {
-  "version": 1,
+  "version": 2,
   "qq_group": "1071293875",
   "share_text": "🎁 完全免费 · 无广告 ｜ 🐰 痞帅兔安卓新版上线\n更新日志：\n🔧 修复取播地址返回空结果\n💬 新增弹幕功能，边看边聊\n🔍 搜索优化：同系列作品优先展示\n📺 剧场优化：自动同步红果官方榜单\n📚 我的页面新增同系列合集，找剧更顺\n📲 下载链接\nhttps://pan.quark.cn/s/353a13dd3c2d",
   "quark_url": "https://pan.quark.cn/s/353a13dd3c2d",
-  "latest_version_code": 255,
-  "latest_version_name": "2.1.23",
+  "latest_version_code": 256,
+  "latest_version_name": "2.1.24",
   "update_log": [
     "修复取播地址为空，点开就能播",
     "新增弹幕，边看边聊",
